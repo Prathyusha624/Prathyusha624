@@ -27,3 +27,10 @@
 [![](https://komarev.com/ghpvc/?username=Prathyusha624&icon=9&color=8)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+## 📌 Projects & Experience
+- **EDI Integration — IBM Sterling Integrator (2021–2024)** — Cognizant, Associate EDI Support: https://github.com/Prathyusha624/edi-sterling-integration
+- **Software Engineering Work (2026–Present)** — Java, React, REST APIs, PostgreSQL: https://github.com/Prathyusha624/software-engineering-work
+- **E-Learning Dashboard (2025)** — React, Flask, SQLite: https://github.com/Prathyusha624/e-learning-dashboard
+- **COVID-19 X-Ray CNN (2021)** — TensorFlow/PyTorch: https://github.com/Prathyusha624/covid-xray-cnn
